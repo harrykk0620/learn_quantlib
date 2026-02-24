@@ -1,0 +1,30 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug LearnQuantLib (MSVC)", // 配置名称，显示在 VSCode 调试下拉菜单中
+            "type": "cppvsdbg", // 使用 Visual Studio 调试器 (Windows)
+            "request": "launch", // 启动程序进行调试
+            "program": "${workspaceFolder}/build/LearnQuantLib.exe", // 指向你的可执行文件
+            "args": [], // 传递给程序的命令行参数，这里为空
+            "stopOnEntry": false, // 是否在程序入口（main函数）处停止
+            "cwd": "${workspaceFolder}", // 程序运行时的当前工作目录
+            "environment": [], // 环境变量，这里为空
+            "justMyCode": true, // 仅调试用户代码，不调试系统代码"
+            // 关键配置：源码映射，让调试器知道去哪里找 QuantLib 的源代码
+            "sourceFileMap": {
+                // 将编译 QuantLib 时记录的源码路径映射到你本地的源码路径
+                // 假设编译时源码路径是 D:\QuantLib，你需要确保本地也有这个路径
+                "D:\\QuantLib": "${workspaceFolder}/../QuantLib"
+            },
+            // 可选：如果调试器找不到符号，可以尝试添加 PDB 搜索路径
+            // "symbolSearchPath": [
+            //     // QuantLib 库的 PDB 文件路径 (通常在构建目录下)
+            //     "${workspaceFolder}/../QuantLib/build_dynamic_dll/ql/CMakeFiles/ql_library.dir",
+            //     // 你项目的 PDB 文件路径 (通常在构建目录下)
+            //     "${workspaceFolder}/build"
+            // ],
+            "console": "integratedTerminal", // 在 VSCode 集成终端中运行程序
+        }
+    ]
+}

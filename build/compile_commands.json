@@ -1,0 +1,20 @@
+[
+{
+  "directory": "D:/LearnQuantLib/build",
+  "command": "C:\\PROGRA~2\\MICROS~3\\2022\\BUILDT~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\QuantLib\\build_dynamic_dll\\include -external:ID:\\QuantLib\\build_dynamic_dll -external:ID:\\QuantLib -external:IC:\\Users\\yangqinkai\\AppData\\Local\\miniconda3\\Library\\include -external:W0 /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /FoCMakeFiles\\LearnQuantLib.dir\\src\\CN_daycounter_test.cpp.obj /FdCMakeFiles\\LearnQuantLib.dir\\ /FS -c D:\\LearnQuantLib\\src\\CN_daycounter_test.cpp",
+  "file": "D:\\LearnQuantLib\\src\\CN_daycounter_test.cpp",
+  "output": "CMakeFiles\\LearnQuantLib.dir\\src\\CN_daycounter_test.cpp.obj"
+},
+{
+  "directory": "D:/LearnQuantLib/build",
+  "command": "C:\\PROGRA~2\\MICROS~3\\2022\\BUILDT~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\QuantLib\\build_dynamic_dll\\include -external:ID:\\QuantLib\\build_dynamic_dll -external:ID:\\QuantLib -external:IC:\\Users\\yangqinkai\\AppData\\Local\\miniconda3\\Library\\include -external:W0 /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /FoCMakeFiles\\LearnQuantLib.dir\\src\\analytic_vanilla.cpp.obj /FdCMakeFiles\\LearnQuantLib.dir\\ /FS -c D:\\LearnQuantLib\\src\\analytic_vanilla.cpp",
+  "file": "D:\\LearnQuantLib\\src\\analytic_vanilla.cpp",
+  "output": "CMakeFiles\\LearnQuantLib.dir\\src\\analytic_vanilla.cpp.obj"
+},
+{
+  "directory": "D:/LearnQuantLib/build",
+  "command": "C:\\PROGRA~2\\MICROS~3\\2022\\BUILDT~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -ID:\\QuantLib\\build_dynamic_dll\\include -external:ID:\\QuantLib\\build_dynamic_dll -external:ID:\\QuantLib -external:IC:\\Users\\yangqinkai\\AppData\\Local\\miniconda3\\Library\\include -external:W0 /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++17 /FoCMakeFiles\\LearnQuantLib.dir\\src\\main.cpp.obj /FdCMakeFiles\\LearnQuantLib.dir\\ /FS -c D:\\LearnQuantLib\\src\\main.cpp",
+  "file": "D:\\LearnQuantLib\\src\\main.cpp",
+  "output": "CMakeFiles\\LearnQuantLib.dir\\src\\main.cpp.obj"
+}
+]
